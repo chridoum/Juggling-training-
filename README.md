@@ -12,9 +12,9 @@ Tout reste sur le téléphone : aucune donnée n'est envoyée sur internet.
 
 Une copie séparée, à l'adresse `/pratiques/`, ouvre l'appli à d'autres pratiques (danse, cirque aérien, musique, arts martiaux, magie, glisse…). Au premier lancement on choisit ses pratiques ; les « agrès » deviennent des « disciplines », groupées et filtrables par pratique. Elle a ses propres données et s'installe à part : elle ne touche pas à la version jonglerie.
 
-## Prépa Jongle (échauffements et étirements)
+## Prépa Jongle
 
-Une appli à part, à l'adresse `/prepa/`, pour s'échauffer avant de jongler et s'étirer après. Sept séances (échauffement général, balles & anneaux, poi · staff · buugeng, express ; étirements poignets & avant-bras, épaules-nuque-dos, général) et 34 exercices montrés par un personnage animé : vue de face, de profil, ou gros plan sur la main. Chrono, annonces vocales, bips, historique et jours d'affilée. Les exercices et leurs poses sont dans `prepa/js/data.js`. Elle a ses propres données et s'installe à part.
+L'appli d'échauffements et d'étirements pour jongleurs a son propre dépôt et sa propre adresse : https://chridoum.github.io/prepa-jongle/ (l'ancienne adresse `/prepa/` y renvoie).
 
 ## Installation sur Android
 

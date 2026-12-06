@@ -69,8 +69,6 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   // La version « Pratiques » (sous-dossier) a son propre service worker : on ne s'en mêle pas.
   if (new URL(req.url).pathname.includes('/pratiques/')) return;
-  // Prépa Jongle (sous-dossier) a aussi son propre service worker.
-  if (new URL(req.url).pathname.includes('/prepa/')) return;
   if (req.method === 'POST' && new URL(req.url).pathname.endsWith('/share')) {
     e.respondWith(stashShare(req).catch(() => Response.redirect(new URL('#/ressources', self.registration.scope).href, 303)));
     return;
